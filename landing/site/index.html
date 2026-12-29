@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Fasolim · Full-stack developer</title>
+<link rel="icon" type="image/png" href="fav.png">
+<meta property="og:title" content="Gabriel Fasolim · Full-stack developer"><meta property="og:description" content="Gabriel Fasolim, full-stack developer. Node.js, NestJS, TypeScript and React. Fintech, payments and IoT. Open to remote roles."><meta property="og:image" content="https://portfoliogabrielfasolim.vercel.app/img/gabriel.jpg">
+<meta name="description" content="Gabriel Fasolim, full-stack developer. Node.js, NestJS, TypeScript and React. Fintech, payments and IoT. Open to remote roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300..500&family=Inter+Tight:wght@400..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+:root{--m:clamp(18px,2.1vw,44px);--fraco:rgb(255 255 255/.55);--fio:rgb(255 255 255/.14);--cor:#c6ff3d;--reta:"Inter Tight",Arial,sans-serif;--ital:"Fraunces",Georgia,serif;--curva:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000;scroll-behavior:smooth}
+body{color:#fff;font:450 16px/1.35 var(--reta);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-color:var(--cor);text-underline-offset:.3em}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:5px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+em{font-family:var(--ital);font-style:italic;font-weight:350;font-size:1.06em;letter-spacing:-.035em}
+.capa{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden;background:radial-gradient(70% 60% at 50% 45%,#071022,#000 75%)}
+#cena{position:absolute;inset:0;width:100%;height:100%}
+.frase{position:absolute;top:calc(var(--m)*.9);left:50%;transform:translateX(-50%);width:min(26em,100% - 2*var(--m));text-align:center;font-size:clamp(15px,1.2vw,22px);text-wrap:balance}
+.nome{position:absolute;left:0;right:0;bottom:clamp(60px,5.4vw,104px);display:flex;justify-content:center;align-items:baseline;gap:.18em;font-weight:500;font-size:14.6vw;line-height:.8;white-space:nowrap;letter-spacing:-.055em;mix-blend-mode:difference;pointer-events:none}
+.nome em{font-size:1.1em}
+.linha{position:absolute;left:var(--m);right:var(--m);bottom:calc(var(--m)*.72);display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:clamp(13px,.95vw,17px)}
+.linha span{display:flex;gap:1.3em}
+.pagina{position:relative;z-index:1;background:#000;overflow-x:clip}
+.secao{padding:clamp(110px,14vw,250px) var(--m) 0}
+.grade{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,1.4vw,28px)}
+.rotulo{grid-column:1/4;font-size:14px;color:var(--fraco);padding-top:.5em}
+.titulo{font-weight:500;letter-spacing:-.055em;line-height:.9;font-size:clamp(52px,10.5vw,230px)}
+.medio{grid-column:4/13;font-size:clamp(42px,5.6vw,128px);line-height:.98}
+.grande{grid-column:6/12;font-size:clamp(22px,2.15vw,40px);line-height:1.22;letter-spacing:-.022em;text-wrap:pretty}
+.retrato{grid-column:1/6;aspect-ratio:4/5;overflow:hidden;background:#111}
+.retrato img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.lado{grid-column:6/13;align-self:center}
+.lado .rotulo{margin-bottom:24px}
+.lado .grande{padding-right:4vw}
+.laudo{--osso:#ece7dd;--verm:#e8401c;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",monospace;background:var(--osso);color:#0c0c0d;margin-top:clamp(110px,14vw,250px);padding:clamp(70px,9vw,160px) var(--m)}
+.laudo .mono{font:400 13px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.laudo .topo{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;border-bottom:1px solid #0c0c0d;padding-bottom:14px}
+.laudo h2{font:400 clamp(52px,9.4vw,200px)/.92 var(--serif);letter-spacing:-.02em;margin:clamp(40px,5vw,90px) 0;max-width:11em}
+.laudo h2 em{font:italic 400 1em var(--serif);letter-spacing:-.02em;color:var(--verm)}
+.laudo .intro{grid-column:7/13;font-size:clamp(18px,1.6vw,30px);line-height:1.3}
+.passos{list-style:none;margin-top:clamp(56px,7vw,120px);row-gap:28px}
+.passos li{grid-column:span 3;border-top:1px solid #0c0c0d;padding-top:14px}
+.passos strong{display:block;font:400 clamp(34px,3.6vw,68px)/1.1 var(--serif);margin:8px 0}
+.sinais{margin-top:clamp(70px,8vw,140px);row-gap:20px;align-items:start}
+.sinais h3{grid-column:1/6;font:400 clamp(30px,3vw,56px)/1.05 var(--serif)}
+.sinais ol{grid-column:7/13;list-style:none}
+.sinais li{display:flex;gap:24px;align-items:baseline;border-bottom:1px solid rgb(12 12 13/.2);padding:14px 0;font-size:clamp(18px,1.4vw,26px)}
+.oferta{margin-top:clamp(70px,8vw,140px);background:#0c0c0d;color:var(--osso);padding:clamp(28px,4vw,72px);row-gap:28px;align-items:end}
+.oferta div{grid-column:1/8}
+.oferta h3{font:400 clamp(40px,5vw,100px)/1 var(--serif);margin:12px 0 18px}
+.oferta p{font-size:clamp(16px,1.3vw,22px);max-width:32em}
+.oferta a{grid-column:9/13;justify-self:end;background:var(--verm);color:#fff;padding:18px 28px;font-size:18px}
+.gigante{font-weight:500;letter-spacing:-.06em;line-height:.9;font-size:clamp(50px,11.6vw,280px);text-align:right;margin-top:clamp(70px,9vw,170px)}
+.gigante span{display:block}
+.numeros{margin-top:clamp(56px,7vw,120px);row-gap:28px}
+.numeros p{grid-column:span 3;border-top:1px solid var(--fio);padding-top:14px;color:var(--fraco);font-size:14px}
+.numeros strong{display:block;color:#fff;font-weight:500;font-size:clamp(38px,4.4vw,84px);letter-spacing:-.05em;line-height:1.05}
+.cabeca{align-items:end;margin-bottom:clamp(56px,7vw,130px)}
+.cabeca h2{grid-column:1/10}.cabeca p{grid-column:10/13;font-size:14px;color:var(--fraco)}
+.caso{align-items:end;row-gap:16px;margin-bottom:clamp(80px,10vw,190px)}
+.midia{grid-row:1;aspect-ratio:16/9;overflow:hidden;position:relative;container-type:inline-size;background:var(--f);color:var(--t)}
+.midia b{position:absolute;left:-.04em;bottom:-.14em;font-weight:600;font-size:var(--s,27cqw);letter-spacing:-.075em;line-height:.9;white-space:nowrap;transition:transform .8s var(--curva)}
+.midia small{position:absolute;left:4cqw;top:4cqw;right:4cqw;font-size:max(11px,2cqw);display:flex;justify-content:space-between;gap:1em}
+.midia i{position:absolute;width:46cqw;aspect-ratio:1;right:-8cqw;top:-10cqw;border-radius:50%;border:8cqw solid currentColor;opacity:.16;transition:transform .8s var(--curva)}
+.caso:hover .midia b{transform:translateY(-.08em)}.caso:hover .midia i{transform:scale(1.18)}
+.midia video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--curva)}.midia:hover video{transform:scale(1.025)}
+.legenda .ver{display:inline-block;margin-top:1.1em;border-bottom:1px solid var(--cor)}
+.legenda{grid-row:1;font-size:14px;line-height:1.45}
+.legenda strong{display:block;font-weight:500;font-size:clamp(24px,2.3vw,44px);letter-spacing:-.035em;line-height:1.05;margin-bottom:.45em}
+.legenda span{display:block}.legenda span+span{color:var(--fraco);margin-top:.5em}
+.a .midia{grid-column:1/9}.a .legenda{grid-column:9/13}
+.b .midia{grid-column:6/13}.b .legenda{grid-column:3/6}
+.c .midia{grid-column:2/8}.c .legenda{grid-column:8/12}
+.d .midia{grid-column:1/13;margin:0 calc(var(--m)*-1)}.d .legenda{grid-row:2;grid-column:5/11}
+.sanfona{margin-top:clamp(44px,5vw,96px);border-bottom:1px solid var(--fio)}
+.item{border-top:1px solid var(--fio)}
+.item button{display:grid;width:100%;align-items:baseline;padding:12px 0 24px;color:rgb(255 255 255/.34);transition:color .35s}
+.item button:hover,.item.aberto button{color:#fff}
+.item small{grid-column:1/2;font-size:14px}
+.item button span{grid-column:2/13;font-weight:500;font-size:clamp(46px,9vw,150px);letter-spacing:-.055em;line-height:1}
+.painel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .6s var(--curva),visibility .6s}
+.aberto .painel{grid-template-rows:1fr;visibility:visible}
+.painel>div{overflow:hidden}
+.painel .fala{grid-column:2/8;font-size:clamp(18px,1.5vw,28px);line-height:1.3;padding-bottom:60px}
+.painel ul{grid-column:9/13;list-style:none;color:var(--fraco)}
+.painel li{border-bottom:1px solid var(--fio);padding:8px 0}
+.jornada{padding-top:clamp(110px,14vw,250px)}.jornada.lateral{padding-top:0;margin-top:clamp(60px,8vw,140px)}
+.lateral .presa{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center}.lateral .janela{overflow:hidden;cursor:auto;flex:none}.lateral .tira{will-change:transform}
+@media(max-height:760px){.lateral .titulo{font-size:42px}.lateral .ano{font-size:110px}.lateral .janela{margin-top:24px}}
+.janela{overflow-x:auto;scrollbar-width:none;margin-top:clamp(36px,5vw,80px);cursor:grab}
+.tira{display:flex;width:max-content;list-style:none;gap:4.6vw;padding:0 var(--m)}
+.tira li{width:clamp(280px,35vw,640px)}
+.ano{font-weight:500;font-size:clamp(110px,15vw,340px);line-height:.85;letter-spacing:-.07em;padding-bottom:.18em}
+.tira h3{font-weight:500;font-size:clamp(22px,2vw,38px);letter-spacing:-.03em;border-top:1px solid var(--fio);padding-top:.7em}
+.tira p{margin-top:.6em}.tira .quando{color:var(--fraco);font-size:14px}
+.contato{padding-bottom:var(--m)}
+.contato .titulo{margin:40px 0 60px}
+.contato .links{display:flex;flex-wrap:wrap;gap:1em 3em;font-size:clamp(20px,2.2vw,42px);border-top:1px solid var(--fio);padding-top:28px}
+.rodape{display:flex;justify-content:space-between;margin-top:100px;font-size:13px;color:var(--fraco)}
+.js .entra{opacity:0;transform:translateY(20px);transition:opacity .9s var(--curva),transform .9s var(--curva)}
+.js .entra.visto{opacity:1;transform:none}
+@media(max-width:760px){
+ .nome{display:block;padding-left:var(--m);bottom:118px;font-size:22vw;line-height:.86}.nome span,.nome em{display:block}
+ .grade>*,.retrato,.lado,.laudo .intro,.passos li,.sinais h3,.sinais ol,.oferta div,.oferta a,.a .midia,.b .midia,.c .midia,.a .legenda,.b .legenda,.c .legenda,.d .legenda,.painel .fala,.painel ul{grid-column:1/13}
+ .legenda{grid-row:2}.oferta a{justify-self:start}.lado .rotulo{margin-top:28px}.numeros p{grid-column:span 6}.item small{grid-column:1/3}.item button span{grid-column:3/13}
+ .painel ul{margin-bottom:36px}.painel .fala{padding-bottom:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .entra{opacity:1;transform:none;transition:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="capa">
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <p class="frase" data-pt="Desenvolvedor full-stack para sistemas em que um erro custa dinheiro: pagamentos, bancos e IoT.">Full-stack developer for systems where mistakes cost money: payments, banking and IoT.</p>
+  <h1 class="nome"><span>Gabriel</span> <em>Fasolim</em></h1>
+  <div class="linha">
+    <span>Curitiba, Brazil <time id="hora"></time></span>
+    <span data-pt="Aberto a remoto">Open to remote</span>
+    <span><a href="https://www.linkedin.com/in/gabrielfasolim/">LinkedIn</a><button id="lingua">PT</button></span>
+    <span><a href="#work" data-pt="Projetos">Work</a><a href="#about" data-pt="Sobre">About</a><a href="#consulting" data-pt="Consultoria">Consulting</a><a href="#contact" data-pt="Contato">Contact</a></span>
+  </div>
+</header>
+
+<div class="pagina"><main>
+<section class="secao" id="about">
+  <div class="grade">
+    <figure class="retrato entra"><img src="img/gabriel.jpg" width="719" height="900" alt="Portrait of Gabriel Fasolim in a navy polo shirt, arms crossed"></figure>
+    <div class="lado">
+    <p class="rotulo">(Info)</p>
+    <p class="grande entra" data-pt="Sou o Gabriel, desenvolvedor full-stack de Curitiba. Construo APIs e aplicações web com Node.js, NestJS, TypeScript e React. Já trabalhei com gateways de pagamento, um banco com operações em cripto e uma plataforma com cerca de 100 mil luminárias conectadas.">I’m Gabriel, a full-stack developer from Curitiba. I build APIs and web apps with Node.js, NestJS, TypeScript and React. I’ve worked on payment gateways, a banking platform with crypto operations and a network of about 100,000 connected streetlights.</p>
+    </div>
+  </div>
+  <p class="gigante entra" data-pt="<span>Do banco de dados</span><span>até <em>a tela.</em></span>"><span>From the database</span><span>to <em>the screen.</em></span></p>
+  <div class="grade numeros">
+    <p class="entra"><strong>3+</strong><span data-pt="anos de experiência profissional">years of professional experience</span></p>
+    <p class="entra"><strong>R$3.8bi</strong><span data-pt="em transações nas plataformas em que trabalhei">processed by platforms I helped build</span></p>
+    <p class="entra"><strong>100k</strong><span data-pt="dispositivos IoT monitorados">IoT devices monitored</span></p>
+    <p class="entra"><strong>2025</strong><span data-pt="melhor TCC de Sistemas de Informação, PUCPR">best Information Systems capstone, PUCPR</span></p>
+  </div>
+</section>
+
+<section class="secao" id="work">
+  <div class="grade cabeca">
+    <h2 class="titulo entra" data-pt="Projetos <em>escolhidos</em>">Selected <em>work</em></h2>
+    <p data-pt="Acadêmicos e pessoais.">Academic and personal.</p>
+  </div>
+  <article class="caso d grade">
+    <a class="midia" href="case-alfred.html" aria-label="alfred case study"><video src="media/alfred.mp4" poster="media/alfred.jpg" muted loop playsinline preload="none"></video></a>
+    <div class="legenda"><strong>Alfred</strong><span data-pt="Meu chefe de gabinete feito de agentes de IA: lê, planeja, delega, decide o que dá para desfazer e lembra de tudo.">My chief of staff made of AI agents: it reads, plans, delegates, decides what can be undone and remembers everything.</span><span>Claude Code, subagents, skills, hooks</span><a class="ver" href="case-alfred.html" data-pt="Ver o processo →">See the process →</a></div>
+  </article>
+  <article class="caso a grade">
+    <a class="midia" href="case-dietto.html" aria-label="dietto case study"><video src="media/dietto.mp4" poster="media/dietto.jpg" muted loop playsinline preload="none"></video></a>
+    <div class="legenda"><strong>Dietto</strong><span data-pt="Plataforma para nutricionistas: pacientes, planos alimentares, antropometria e relatórios em PDF. Eleito o melhor TCC de Sistemas de Informação da PUCPR em 2025.">A platform for independent nutritionists: patients, diet plans, anthropometry and PDF reports. Voted best Information Systems capstone at PUCPR in 2025.</span><span>React, Next.js, NestJS, TypeScript</span><a class="ver" href="case-dietto.html" data-pt="Ver o processo →">See the process →</a></div>
+  </article>
+  <article class="caso b grade">
+    <a class="midia" href="case-eco.html" aria-label="eco case study"><video src="media/eco.mp4" poster="media/eco.jpg" muted loop playsinline preload="none"></video></a>
+    <div class="legenda"><strong data-pt="Painel Macro Brasil">Brazil Macro Dashboard</strong><span data-pt="Indicadores econômicos e carteira de investimentos num lugar só, com Clean Architecture.">Economic indicators and an investment portfolio in one place, built with Clean Architecture.</span><span>NestJS, PostgreSQL, React, Capacitor, Docker</span><a class="ver" href="case-eco.html" data-pt="Ver o processo →">See the process →</a></div>
+  </article>
+  <article class="caso c grade">
+    <a class="midia" href="case-agenda.html" aria-label="agenda case study"><video src="media/agenda.mp4" poster="media/agenda.jpg" muted loop playsinline preload="none"></video></a>
+    <div class="legenda"><strong>Agenda Hub</strong><span data-pt="SaaS de agenda para profissionais autônomos, reconhecido pela banca da PUCPR.">A scheduling SaaS for independent professionals, recognised by the PUCPR review board.</span><span>Angular, .NET</span><a class="ver" href="case-agenda.html" data-pt="Ver o processo →">See the process →</a></div>
+  </article>
+  <article class="caso d grade">
+    <a class="midia" href="case-ichild.html" aria-label="ichild case study"><video src="media/ichild.mp4" poster="media/ichild.jpg" muted loop playsinline preload="none"></video></a>
+    <div class="legenda"><strong>iChild</strong><span data-pt="Gestão inteligente de transporte escolar. 1º lugar pela banca e pelo voto popular.">Smart school transport management. First place with both the jury and the popular vote.</span><a class="ver" href="case-ichild.html" data-pt="Ver o processo →">See the process →</a></div>
+  </article>
+</section>
+
+<section class="laudo" id="consulting">
+  <p class="topo mono"><span data-pt="(Consultoria)">(Consulting)</span><span data-pt="Orientação, não desenvolvimento">Guidance, not development</span></p>
+  <h2 class="entra" data-pt="Você continua criando com IA. Só deixa de criar <em>às cegas.</em>">Keep building with AI. Just stop building <em>blind.</em></h2>
+  <div class="grade"><p class="intro" data-pt="Para quem cria sistemas com IA sem precisar saber programar: donos de negócio, autônomos e empreendedores. Construir sem engenheiro é como levantar uma casa: ela pode ficar de pé, mas ninguém sabe se a estrutura é segura.">For people who build software with AI without being programmers: business owners, independent professionals and founders. It’s like building a house without an engineer. It may stand, but nobody knows if the structure is safe.</p></div>
+  <ol class="grade passos">
+    <li class="entra"><span class="mono">01</span><strong data-pt="Revisar">Review</strong><p data-pt="O que está errado ou arriscado.">What’s wrong or risky.</p></li>
+    <li class="entra"><span class="mono">02</span><strong data-pt="Organizar">Organize</strong><p data-pt="Projeto funcionando e pronto para crescer.">A project that works and is ready to grow.</p></li>
+    <li class="entra"><span class="mono">03</span><strong data-pt="Proteger">Protect</strong><p data-pt="Seus dados e as brechas de segurança.">Your data and the security gaps.</p></li>
+    <li class="entra"><span class="mono">04</span><strong data-pt="Ensinar">Teach</strong><p data-pt="Usar a IA direito, sem tentativa e erro.">Use AI well, without trial and error.</p></li>
+  </ol>
+  <div class="grade sinais">
+    <h3 data-pt="Seu sistema provavelmente precisa de um engenheiro se:">Your system probably needs an engineer if:</h3>
+    <ol>
+      <li><span class="mono">1</span><span data-pt="Você não sabe onde estão os dados">You don’t know where your data is</span></li>
+      <li><span class="mono">2</span><span data-pt="Só a IA entende o projeto">Only the AI understands the project</span></li>
+      <li><span class="mono">3</span><span data-pt="Não há backup testado">There’s no tested backup</span></li>
+      <li><span class="mono">4</span><span data-pt="Há senhas coladas no código">Passwords are pasted into the code</span></li>
+      <li><span class="mono">5</span><span data-pt="Cada ajuste quebra outra coisa">Every fix breaks something else</span></li>
+      <li><span class="mono">6</span><span data-pt="Ninguém da área olhou">Nobody in the field has looked at it</span></li>
+    </ol>
+  </div>
+  <div class="grade oferta">
+    <div><span class="mono" data-pt="Oferta de entrada">Where to start</span><h3 data-pt="Auditoria Express">Express Audit</h3><p data-pt="Revisão de segurança, estrutura e riscos, relatório em linguagem simples (crítico, importante, pode esperar), correções urgentes em ordem e conversa de devolutiva.">A review of security, structure and risks, a plain-language report (critical, important, can wait), urgent fixes in order and a walkthrough call.</p></div>
+    <a href="https://wa.me/5546991206418?text=Ol%C3%A1%2C%20Gabriel!%20Quero%20saber%20da%20Auditoria%20Express." data-pt="Falar no WhatsApp →">Message me on WhatsApp →</a>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="grade"><p class="rotulo">(Stack)</p><h2 class="titulo medio entra" data-pt="Mais que <em>código.</em>">More than <em>code.</em></h2></div>
+  <div class="sanfona">
+    <div class="item aberto"><h3><button class="grade" aria-expanded="true"><small>01</small><span>Back end</span></button></h3><div class="painel"><div><div class="grade">
+      <p class="fala" data-pt="Módulos, endpoints e integrações entre sistemas financeiros. É onde passo a maior parte do tempo.">Modules, endpoints and integrations between financial systems. This is where I spend most of my time.</p>
+      <ul><li>NestJS, Node.js</li><li>TypeScript, C# / .NET</li><li>REST APIs, TypeORM</li></ul></div></div></div></div>
+    <div class="item"><h3><button class="grade" aria-expanded="false"><small>02</small><span>Front end</span></button></h3><div class="painel"><div><div class="grade">
+      <p class="fala" data-pt="Interfaces e painéis em tempo real ligados a APIs de verdade.">Interfaces and real-time dashboards wired to real APIs.</p>
+      <ul><li>React, Next.js</li><li>Vue.js, Angular</li><li>Tailwind CSS</li></ul></div></div></div></div>
+    <div class="item"><h3><button class="grade" aria-expanded="false"><small>03</small><span data-pt="Dados e nuvem">Data &amp; cloud</span></button></h3><div class="painel"><div><div class="grade">
+      <p class="fala" data-pt="Bancos relacionais, contêineres e investigação de incidentes que atravessam vários serviços.">Relational databases, containers and incident investigation across multiple services.</p>
+      <ul><li>PostgreSQL, MySQL</li><li>Docker</li><li>AWS Lambda</li></ul></div></div></div></div>
+    <div class="item"><h3><button class="grade" aria-expanded="false"><small>04</small><span data-pt="IA">AI systems</span></button></h3><div class="painel"><div><div class="grade">
+      <p class="fala" data-pt="Agentes que leem, redigem e preparam, com aprovação humana antes de qualquer resultado sair.">Agents that read, draft and prepare, with human approval before anything goes out.</p>
+      <ul><li>Claude Agent SDK</li><li>Claude Code</li><li data-pt="Aprovação humana no fluxo">Human-in-the-loop</li></ul></div></div></div></div>
+  </div>
+</section>
+
+<section class="jornada"><div class="presa">
+  <div class="grade" style="padding:0 var(--m)"><p class="rotulo">(Journey)</p><h2 class="titulo medio entra" data-pt="Desde <em>2023.</em>">Since <em>2023.</em></h2></div>
+  <div class="janela" tabindex="0" aria-label="Career timeline"><ol class="tira">
+    <li><p class="ano">2023</p><h3>Hardness</h3><p class="quando">Web Developer Intern</p><p data-pt="Aplicações web em MVC e Docker introduzido no deploy do time.">MVC web apps, and brought Docker into the team’s deployment.</p></li>
+    <li><p class="ano">2023</p><h3>Radioenge</h3><p class="quando">Intern → Junior Full-Stack · 2023–2025</p><p data-pt="Painéis em tempo real para cerca de 100 mil dispositivos de iluminação pública.">Real-time dashboards for about 100,000 public-lighting IoT devices.</p></li>
+    <li><p class="ano">2025</p><h3>Quantum Tech Ventures</h3><p class="quando">Full-Stack Engineer · 2025–2026</p><p data-pt="Gateways de pagamento (Gates2B) e Globaldex, um banco descentralizado com operações em cripto.">Payment gateways (Gates2B) and Globaldex, a decentralized banking platform with crypto operations.</p></li>
+    <li><p class="ano">2026</p><h3>Spacecom</h3><p class="quando" data-pt="Full-Stack · atual">Full-Stack Engineer · now</p><p data-pt="Funcionalidades em um produto crítico de segurança pública, usado em 15 estados e no DF.">Features for a mission-critical public-safety product used in 15 Brazilian states and the Federal District.</p></li>
+    <li><p class="ano"><em>Next</em></p><h3 data-pt="Seu time">Your team</h3><p><a href="#contact" data-pt="Vamos conversar →">Let’s talk →</a></p></li>
+  </ol></div>
+  <p class="quando" style="padding:30px var(--m) 0;color:var(--fraco)" data-pt="PUCPR, Sistemas de Informação (2022–2025, com honra acadêmica). Pós em Mercados Financeiros, FAE (em curso). Inglês avançado.">B.Sc. Information Systems, PUCPR (2022–2025, academic honors). Postgraduate in Financial Markets, FAE (ongoing). Advanced English.</p>
+</div></section>
+
+<section class="secao contato" id="contact">
+  <p style="color:var(--fraco)" data-pt="Aberto a vagas remotas e projetos como contractor.">Open to remote contractor roles and projects.</p>
+  <h2 class="titulo entra" data-pt="Vamos <em>conversar.</em>">Let’s <em>talk.</em></h2>
+  <p class="links"><a href="mailto:gabrielfasolim@hotmail.com">gabrielfasolim@hotmail.com</a><a href="https://www.linkedin.com/in/gabrielfasolim/">LinkedIn</a><a href="https://wa.me/5546991206418">WhatsApp</a></p>
+  <p class="rodape"><a href="#" data-pt="Voltar ao topo">Back to top</a><span>© 2026 Gabriel Fasolim</span></p>
+</section>
+</main></div>
+
+<script>
+const hora=()=>document.getElementById('hora').textContent=new Date().toLocaleTimeString('en-US',{timeZone:'America/Sao_Paulo',hour:'numeric',minute:'2-digit'});
+hora();setInterval(hora,30000);
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('visto')),{threshold:.15});
+document.querySelectorAll('.entra').forEach(e=>io.observe(e));
+document.querySelectorAll('.item button').forEach(b=>b.onclick=()=>document.querySelectorAll('.item').forEach(i=>{
+  const on=i.contains(b);i.classList.toggle('aberto',on);i.querySelector('button').setAttribute('aria-expanded',on)}));
+const jornada=document.querySelector('.jornada'),janela=jornada.querySelector('.janela'),tira=jornada.querySelector('.tira'),parado=matchMedia('(prefers-reduced-motion: reduce)');
+let curso=0;
+const andar=()=>{if(!curso)return;const p=Math.min(1,Math.max(0,-jornada.getBoundingClientRect().top/curso));janela.scrollLeft=0;tira.style.transform=`translateX(${-p*curso}px)`};
+const medirJornada=()=>{jornada.classList.toggle('lateral',!parado.matches);curso=parado.matches?0:Math.max(0,tira.scrollWidth-janela.clientWidth);jornada.style.height=curso?`${jornada.firstElementChild.offsetHeight+curso}px`:'';if(!curso)tira.style.transform='';andar()};
+addEventListener('scroll',andar,{passive:true});addEventListener('resize',medirJornada);document.fonts.ready.then(medirJornada);medirJornada();
+const textos=[...document.querySelectorAll('[data-pt]')].map(el=>({el,en:el.innerHTML,pt:el.dataset.pt}));
+let pt=false;
+const filme=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.35});
+document.querySelectorAll('.midia video').forEach(v=>filme.observe(v));
+document.getElementById('lingua').onclick=e=>{pt=!pt;textos.forEach(t=>t.el.innerHTML=pt?t.pt:t.en);e.target.textContent=pt?'EN':'PT';requestAnimationFrame(medirJornada);localStorage.setItem('pt',pt?'1':'0');document.documentElement.lang=pt?'pt-BR':'en'};
+if(localStorage.getItem('pt')==='1')document.getElementById('lingua').click();
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+import {RoomEnvironment} from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/environments/RoomEnvironment.js';
+const tela=document.getElementById('cena');
+const r=new THREE.WebGLRenderer({canvas:tela,antialias:true,alpha:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));r.toneMapping=THREE.ACESFilmicToneMapping;
+const cena=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100);cam.position.z=11;
+cena.environment=new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
+const geo=new THREE.TorusKnotGeometry(1.7,.62,320,48,2,3);
+const p=geo.attributes.position,cores=new Float32Array(p.count*3);
+const [c1,c2,c3]=['#3d2bff','#00b7ff','#c6ff3d'].map(c=>new THREE.Color(c)),c=new THREE.Color();
+for(let i=0;i<p.count;i++){const t=THREE.MathUtils.clamp((p.getY(i)+2.6)/5.2,0,1);
+  t<.5?c.lerpColors(c1,c2,t*2):c.lerpColors(c2,c3,t*2-1);c.toArray(cores,i*3)}
+geo.setAttribute('color',new THREE.BufferAttribute(cores,3));
+const no=new THREE.Mesh(geo,new THREE.MeshPhysicalMaterial({vertexColors:true,roughness:.18,metalness:.2,clearcoat:1,clearcoatRoughness:.08}));
+cena.add(no);
+const luz=new THREE.DirectionalLight('#fff',1.6);luz.position.set(-4,5,6);cena.add(luz);
+let mx=0,my=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const medir=()=>{const w=tela.clientWidth,h=tela.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+  no.scale.setScalar(Math.min(.84,w/h*.82));no.position.y=w<h?.4:.05};
+addEventListener('resize',medir);medir();
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+r.setAnimationLoop(ms=>{if(scrollY>innerHeight)return;const t=calmo?0:ms/1000;
+  no.rotation.x+=(my*.6+Math.sin(t*.3)*.25-no.rotation.x)*.05;
+  no.rotation.y+=(mx*.9+Math.sin(t*.22)*.5-no.rotation.y)*.05;
+  no.rotation.z=t*.08;r.render(cena,cam)});
+</script>
+</body>
+</html>
